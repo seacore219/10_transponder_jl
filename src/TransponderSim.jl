@@ -1,12 +1,13 @@
+### Import random and statistics from Julia, KernelAbstractions for CPU and GPU, MLDataDevices for deciding whether arrays go to GPU or CPU
 module TransponderSim
-using KernelAbstractions
+using KernelAbstractions #using = from
 import MLDataDevices
 using MLDataDevices: get_device, gpu_device, cpu_device, AbstractGPUDevice
 import Random
 using Random: AbstractRNG, Xoshiro
-using Statistics: mean
+using Statistics: mean 
 
-export AbstractDeviceCell, RFTransponder, RFStepper, NTronTransponder, NTronStepper,
+export AbstractDeviceCell, RFTransponder, RFStepper, NTronTransponder, NTronStepper, # to make these "using"
        loop_time_constant, resonance_frequency, quality_factor, phasor_equivalent,
        cell_state, cell_step, cell_output, cell_phasor, cell_simulate, cell_stepper,
        stepper_to, time_scaled,
